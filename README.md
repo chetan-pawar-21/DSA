@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/chetan-pawar-21/DSA/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/chetan-pawar-21/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/chetan-pawar-21/DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/chetan-pawar-21/DSA/tree/master/0131-palindrome-partitioning) |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0060-permutation-sequence](https://github.com/chetan-pawar-21/DSA/tree/master/0060-permutation-sequence) |
+| [0070-climbing-stairs](https://github.com/chetan-pawar-21/DSA/tree/master/0070-climbing-stairs) |
 | [2409-count-days-spent-together](https://github.com/chetan-pawar-21/DSA/tree/master/2409-count-days-spent-together) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/chetan-pawar-21/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/chetan-pawar-21/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -301,4 +303,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/chetan-pawar-21/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/chetan-pawar-21/DSA/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
